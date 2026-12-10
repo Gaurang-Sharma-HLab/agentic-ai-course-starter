@@ -1,0 +1,11 @@
+llama-index
+llama-index-embeddings-huggingface
+llama-index-llms-ollama
+llama-index-vector-stores-chroma
+ollama
+sentence-transformers
+chromadb
+unstructured[pdf,docx]
+streamlit
+pypdf
+python-docx

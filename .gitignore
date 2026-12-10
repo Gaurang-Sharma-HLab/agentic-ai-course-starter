@@ -1,0 +1,10 @@
+.venv/
+.env/
+__pycache__/
+*.py[cod]
+.DS_Store
+.chroma/
+data/processed/
+.flake8
+/data
+ASK_HABILELABS.md
