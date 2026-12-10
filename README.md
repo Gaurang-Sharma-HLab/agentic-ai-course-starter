@@ -1,6 +1,6 @@
 # Ask Habilelabs
 
-An internal Q&A RAG assistant built for **Week 3 — Agentic AI Course (RAG Project: Ask Habilelabs)** using a **100% open-source, local-first stack** (no paid APIs or API keys required).
+An internal Q&A RAG assistant built using a **100% open-source, stack**.
 
 ## What It Does
 
